@@ -1,0 +1,124 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Petrichella, S.": {},
+    "Johnson, N.": {
+      "orcid": "0000-0002-1020-6091"
+    },
+    "He, B.": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.4757842.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0174879",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001843",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001843",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NSF",
+      "award_number": "CBET 1264782"
+    },
+    {
+      "funder_name": "NSF",
+      "award_number": "CBET 1450956"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "EB021027"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "EY023101"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "NS096761"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "AT009263"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "EB008389"
+    }
+  ],
+  "title": "Data for Petrichella, S, Johnson, N, He, B. The Influence of Corticospinal Activity on TMS-Evoked Activity and Connectivity in Healthy Subjects: A TMS-EEG Study PLOS ONE 2017",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "12.91 MB (46 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS derivative of averaged TMS-evoked EEG potentials from 11 healthy subjects, originally published by Petrichella et al. (2017). Single-pulse TMS was delivered to the left and right primary motor cortex hotspots at threshold intensity, and trials were divided into those with and without motor-evoked potentials. The dataset contains 44 averaged recordings (4 conditions x 11 subjects) of 64-channel EEG, covering -1 to 2 s around the stimulus at 500 Hz, for studying how corticospinal activity influences TMS-evoked activity and connectivity.",
+  "methods_description": "TMS was applied at the left and right M1 hotspots (0.2 Hz, 2 blocks of 100 trials each) at threshold intensity. Trials were split into MEP (>=50 uV) and No-MEP using EMG. EEG was recorded with 64-channel TMS-compatible caps (ground AFz, reference FCz) at 5 kHz with 0.1-500 Hz online filtering. The authors visually rejected trials, segmented data into 3 s epochs (-1 to 2 s), excluded the stimulus artifact, applied an 80 Hz low-pass and 60 Hz notch filter, downsampled to 500 Hz, baseline corrected, and averaged per condition. The averaged data were converted to BDF with MNE-BIDS, with NaN values replaced by 0 uV.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "TMS-EEG"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Evoked Potentials, Motor",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019054"
+    },
+    {
+      "term": "TMS-evoked potentials"
+    },
+    {
+      "term": "connectivity"
+    }
+  ],
+  "source_hash": "dd65fcf0b6c0ad0cbe14880cc505d64ad5deb6cb2601c408d75e4c1c9efe81fe"
+}
