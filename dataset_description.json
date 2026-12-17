@@ -1,0 +1,41 @@
+{
+  "Name": "Data for Petrichella, S, Johnson, N, He, B. The Influence of Corticospinal Activity on TMS-Evoked Activity and Connectivity in Healthy Subjects: A TMS-EEG Study PLOS ONE 2017",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Petrichella, S.",
+    "Johnson, N.",
+    "He, B."
+  ],
+  "Acknowledgements": "Please cite original paper: Petrichella et al., PLOS ONE 12(4): e0174879, doi:10.1371/journal.pone.0174879",
+  "HowToAcknowledge": "Cite Petrichella et al. 2017 and this BIDS derivative.",
+  "Funding": [
+    "NSF CBET 1264782",
+    "NSF CBET 1450956",
+    "NIH EB021027",
+    "NIH EY023101",
+    "NIH NS096761",
+    "NIH AT009263",
+    "NIH EB008389"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0174879",
+    "https://figshare.com/articles/dataset/Data_for_Petrichella_S_Johnson_N_He_B_The_Influence_of_Corticospinal_Activity_on_TMS-Evoked_Activity_and_Connectivity_in_Healthy_Subjects_A_TMS-EEG_Study_PLOS_ONE_2017/4757842"
+  ],
+  "DatasetDOI": "10.6084/m9.figshare.4757842.v1",
+  "GeneratedBy": [
+    {
+      "Name": "ncpriv-s6 figshare_4757842 converter",
+      "Description": "Converted from averaged TMS-evoked EEG MAT files (Petrichella 2017) containing 64-channel 500Hz averaged TEPs (-1 to 2s) for 11 subjects, 4 conditions (Left/Right M1 x MEP/NoMEP). Original online sampling 5kHz, filtered 0.1-500Hz, low-pass 80Hz, notch 60Hz, downsampled to 500Hz, baseline corrected, averaged. Conversion uses MNE-BIDS write_raw_bids to BDF, preserving channel order from README. NaN entries representing rejected channels/trials in original MATs were replaced with 0 uV for BDF encoding; missing data flags noted in channels.tsv status."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.4757842.v1",
+      "URL": "https://figshare.com/articles/dataset/Data_for_Petrichella_S_Johnson_N_He_B_The_Influence_of_Corticospinal_Activity_on_TMS-Evoked_Activity_and_Connectivity_in_Healthy_Subjects_A_TMS-EEG_Study_PLOS_ONE_2017/4757842/1",
+      "Version": "v1"
+    }
+  ],
+  "Version": "1.0.0"
+}

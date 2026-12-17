@@ -1,0 +1,39 @@
+{
+  "TaskName": "tms",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": {
+    "Low-pass filter": {
+      "cutoff (Hz)": 80
+    },
+    "Notch filter": {
+      "cutoff (Hz)": 60
+    },
+    "Downsampling": {
+      "from (Hz)": 5000,
+      "to (Hz)": 500
+    }
+  },
+  "RecordingDuration": 2.998,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "TMS to left M1 hotspot, trials without MEP, averaged TEP. Averaged TEP -1 to 2s around TMS pulse at 500Hz. Originally 5kHz; downsampled.",
+  "ManufacturersModelName": "Fast N' Easy TMS Cap 64ch",
+  "HardwareFilters": {
+    "Highpass filter": {
+      "cutoff (Hz)": 0.1
+    },
+    "Lowpass filter": {
+      "cutoff (Hz)": 500
+    }
+  }
+}
