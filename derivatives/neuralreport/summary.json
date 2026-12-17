@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T15:02:40+00:00",
+  "generated_at": "2026-12-17T15:24:15+00:00",
   "dataset_id": "nm001843",
   "dataset_title": "Data for Petrichella, S, Johnson, N, He, B. The Influence of Corticospinal Activity on TMS-Evoked Activity and Connectivity in Healthy Subjects: A TMS-EEG Study PLOS ONE 2017",
   "modality": "eeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T150235Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T152410Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "7b28b55bdf1184af",
+      "cache_root": "5d3237c1f2497118",
       "complete": true
     },
-    "generated_at": "2026-12-17T15:02:35+00:00",
-    "invocation_id": "c953073cfb914205861a52a0e3d75dbc",
+    "generated_at": "2026-12-17T15:24:10+00:00",
+    "invocation_id": "10f0b2d5773b4f839c9c9fcb258860a1",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00025773048400878906,
-        "overview": 0.0007041841745376587,
-        "data_volume": 0.0016607940196990967,
-        "study_overview": 0.25484412908554077,
-        "sensor3d": 0.0001198500394821167,
-        "events": 0.013649940490722656,
-        "evoked": 3.1441450119018555e-06,
-        "decoding": 1.9818544387817383e-06,
-        "drop_grid": 1.8477439880371094e-06,
-        "encoding": 1.7881393432617188e-06,
-        "connectivity": 2.086162567138672e-06,
-        "config": 0.004972085356712341,
-        "runtime": 0.00011925399303436279
+        "verdict": 0.0002225637435913086,
+        "overview": 0.0006537139415740967,
+        "data_volume": 0.0018141120672225952,
+        "study_overview": 0.26104797422885895,
+        "sensor3d": 0.0001265406608581543,
+        "events": 0.014643639326095581,
+        "evoked": 3.3676624298095703e-06,
+        "decoding": 1.6540288925170898e-06,
+        "drop_grid": 1.7285346984863281e-06,
+        "encoding": 1.7434358596801758e-06,
+        "connectivity": 1.7285346984863281e-06,
+        "config": 0.00488436222076416,
+        "runtime": 0.00011900067329406738
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T15:02:35+00:00",
+      "recorded_at": "2026-12-17T15:24:10+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.7922085076570511,
-      "accounted_s": 0.6822869181632996,
-      "overhead_s": 0.10992158949375153,
+      "total_s": 0.8075850307941437,
+      "accounted_s": 0.6997575759887695,
+      "overhead_s": 0.10782745480537415,
       "phases": {
-        "events loading (Study.run)": 0.3317829519510269,
-        "events url map": 0.015873953700065613,
-        "figures build": 0.0017084181308746338,
-        "verdict": 0.00018042325973510742,
-        "report + figures": 0.3327411711215973
+        "events loading (Study.run)": 0.34089893102645874,
+        "events url map": 0.016402140259742737,
+        "figures build": 0.0016211867332458496,
+        "verdict": 0.00019749999046325684,
+        "report + figures": 0.34063781797885895
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T150235Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T152410Z_validation.single.html"
   },
   "failures": []
 }
