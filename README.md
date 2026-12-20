@@ -18,7 +18,18 @@ BIDS derivative of figshare:4757842 – TMS-evoked EEG dataset from Petrichella 
 - Figshare DOI: 10.6084/m9.figshare.4757842.v1 (files: EEG_MEP_Left_M1_11_Subjs.mat etc., README-3-2017.txt)
 - Original paper: Petrichella et al. 2017 PLOS ONE, doi:10.1371/journal.pone.0174879
 - Licence CC-BY-4.0
-- Ethics: Study collected under University of Minnesota; see paper for ethics (PLOS ONE statement) – approval details in publication. Original README notes support but not explicit IRB quote; dataset treated as derivative with ethics referencing original publication.
+- Ethics: the original study was "The study was specifically approved by the Institutional Review Board of the University of Minnesota. All participants were recruited between May 2013 and March 2015 and provided written informed consent prior to participation." (Petrichella et al., PLOS ONE 2017, doi:10.1371/journal.pone.0174879). The same text is in `dataset_description.json` as `EthicsApprovals`.
+
+## Events
+- No `*_events.tsv` tables are included. Each recording is one trial-averaged, time-locked TEP (`TaskDescription` in `*_eeg.json`): the epoch runs -1 to 2 s around the TMS pulse, so time 0 in each file is the pulse. Trial-level event timing is not included.
+
+## Counts
+- 11 subjects, 0 sessions, 44 BDF recordings (4 acq per subject), 64 EEG channels per recording, 500 Hz sampling rate.
+
+## Directory layout
+- `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.json`, `participants.tsv`
+- `derivatives/neuralreport/` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`)
+- `sub-01` .. `sub-11`, each with `sub-XX_scans.tsv` and `eeg/` (per recording: `_eeg.bdf`, `_eeg.json`, `_channels.tsv`)
 
 ## Conversion
 - Verified MATLAB MAT files containing 64 x (11 x 1500) float32 values.

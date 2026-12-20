@@ -23,10 +23,12 @@
     "https://doi.org/10.1371/journal.pone.0174879",
     "https://figshare.com/articles/dataset/Data_for_Petrichella_S_Johnson_N_He_B_The_Influence_of_Corticospinal_Activity_on_TMS-Evoked_Activity_and_Connectivity_in_Healthy_Subjects_A_TMS-EEG_Study_PLOS_ONE_2017/4757842"
   ],
-  "DatasetDOI": "10.6084/m9.figshare.4757842.v1",
+  "EthicsApprovals": [
+    "The study was specifically approved by the Institutional Review Board of the University of Minnesota. All participants were recruited between May 2013 and March 2015 and provided written informed consent prior to participation."
+  ],
   "GeneratedBy": [
     {
-      "Name": "ncpriv-s6 figshare_4757842 converter",
+      "Name": "figshare_4757842_to_bids",
       "Description": "Converted from averaged TMS-evoked EEG MAT files (Petrichella 2017) containing 64-channel 500Hz averaged TEPs (-1 to 2s) for 11 subjects, 4 conditions (Left/Right M1 x MEP/NoMEP). Original online sampling 5kHz, filtered 0.1-500Hz, low-pass 80Hz, notch 60Hz, downsampled to 500Hz, baseline corrected, averaged. Conversion uses MNE-BIDS write_raw_bids to BDF, preserving channel order from README. NaN entries representing rejected channels/trials in original MATs were replaced with 0 uV for BDF encoding; missing data flags noted in channels.tsv status."
     }
   ],
@@ -37,5 +39,5 @@
       "Version": "v1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

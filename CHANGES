@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Removed DatasetDOI (duplicated SourceDatasets); fixed GeneratedBy Name.
+  - Added EthicsApprovals (verbatim from Petrichella et al. 2017).
+  - README: exact counts, ethics statement, directory layout.
+  - Added LICENSE file (CC-BY-4.0).
+1.0.0	2026-12-17
   - Initial BIDS conversion and validation.
