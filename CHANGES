@@ -1,3 +1,5 @@
+1.0.2	2026-12-21
+  - Replaced git-annex pointer in derivatives/neuralreport/report.html with regular-Git static HTML summary rendered from summary.json and pinned *.html in .gitattributes; bumped Version to 1.0.2.
 1.0.1	2026-12-20
   - Removed DatasetDOI (duplicated SourceDatasets); fixed GeneratedBy Name.
   - Added EthicsApprovals (verbatim from Petrichella et al. 2017).
