@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Petrichella, S, Johnson, N, He, B. The Influence of Corticospinal Activity on TMS-Evoked Activity and Connectivity in Healthy Subjects: A TMS-EEG Study PLOS ONE 2017",
-  "description": "A BIDS derivative of trial-averaged TMS-evoked EEG potentials from 11 healthy participants, originally published by Petrichella et al. (2017). Single-pulse TMS was delivered to left and right primary motor cortex hotspots at threshold intensity. Recordings are divided into MEP and No-MEP conditions based on EMG response, to examine how corticospinal activity influences TMS-evoked activity and connectivity. The dataset has 44 averaged recordings of 64 EEG channels at 500 Hz, spanning -1 to 2 s around the pulse.",
-  "methods_description": "TMS was applied at 0.2 Hz to left and right M1 hotspots (2 blocks of 100 trials each) at threshold intensity, with 64-channel TMS-compatible EEG recorded at 5 kHz (0.1-500 Hz online filter, reference FCz, ground AFz). Trials were split into MEP (>=50 uV) and No-MEP using EMG. Preprocessing included visual trial rejection, 3 s segmentation, low-pass at 80 Hz, 60 Hz notch, downsampling to 500 Hz, baseline correction and averaging per condition. Averaged MAT files were converted to BDF with MNE-BIDS.",
+  "description": "A BIDS derivative of the figshare TMS-EEG dataset from Petrichella et al. (2017), containing trial-averaged TMS-evoked potentials from 11 healthy subjects. Single-pulse TMS was delivered to left and right primary motor cortex at threshold intensity, and recordings were split by presence or absence of a motor-evoked potential (MEP). The dataset has 44 recordings (4 conditions x 11 subjects) of 64-channel EEG sampled at 500 Hz, spanning -1 to 2 s around the pulse.",
+  "methods_description": "TMS was applied at 0.2 Hz over the left and right M1 hotspots (2 blocks of 100 trials each) at threshold intensity. EEG was recorded with 64-channel TMS-compatible caps (ground AFz, reference FCz) at 5 kHz with 0.1-500 Hz online filtering. Preprocessing included visual trial rejection, 3 s segmentation, removal of the stimulus artifact, 80 Hz low-pass filtering, 60 Hz notch filtering, downsampling to 500 Hz, baseline correction, and averaging per condition. Trials were divided into MEP (>=50 uV) and No-MEP using EMG. Averaged data were converted to BDF with MNE-BIDS, and NaN values for rejected channels were replaced with 0 uV.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,14 +33,10 @@
     {
       "term": "Evoked Potentials, Motor",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019054"
     },
     {
       "term": "TMS-evoked potentials"
-    },
-    {
-      "term": "corticospinal activity"
     }
   ],
   "related_identifiers": [
@@ -121,5 +117,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "99983065bb48cd6b077bb6012d295cc318ceb61bbbc4baa0268afce8ba207ec6"
+  "source_hash": "74fa5cea282df689943c0c9f66a6f0199af94c069ce64b617932e7ea3d09c563"
 }
