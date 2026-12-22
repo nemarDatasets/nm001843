@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001843-blue)](https://doi.org/10.82901/nemar.nm001843)
+
 # Data for Petrichella, S, Johnson, N, He, B. The Influence of Corticospinal Activity on TMS-Evoked Activity and Connectivity in Healthy Subjects: A TMS-EEG Study PLOS ONE 2017
 
 BIDS derivative of figshare:4757842 – TMS-evoked EEG dataset from Petrichella et al. 2017 (PLOS ONE).
